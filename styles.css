@@ -984,6 +984,12 @@ input {
   display: none;
 }
 
+@media (min-width: 721px) {
+  .mobile-cart-bar {
+    display: none;
+  }
+}
+
 .mobile-cart-info {
   display: flex;
   flex-direction: column;
